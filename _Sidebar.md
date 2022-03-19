@@ -1,1 +1,1 @@
-> Color
+> [Color](https://github.com/starmun-0010/stardust/wiki/Color)

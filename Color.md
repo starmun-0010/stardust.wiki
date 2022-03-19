@@ -1,0 +1,3 @@
+Hierarchy
+
+Item > Mineral > ItemModel 
